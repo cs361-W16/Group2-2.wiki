@@ -1,0 +1,1 @@
+This game, Aces Up, is implemented with the framework Ninja with a MVC model.  Our target user is a younger gaming audience who will benefit from an easy, simplistic, and warm design. The platform is a desktop computer, preferably the latest version of Google Chrome. The optimal screen size is a 15' screen to view our game at it's best.
