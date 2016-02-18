@@ -8,7 +8,7 @@
 
 * The Spanish deck option should support a standard Spanish Deck 
 
-          The deck consists of 40 cards, divided into 4 suits: Coins, Cups, Swords and Clubs*. 
+          The deck consists of 40 cards, divided into 4 suits: Coins, Cups, Swords and Clubs. 
 
           Each Suit consists of 1-7, Jack, Knight, and King. The "Ace" is 1, and is low. 
 * The game logic (such as remove and move) should work for both decks. 
